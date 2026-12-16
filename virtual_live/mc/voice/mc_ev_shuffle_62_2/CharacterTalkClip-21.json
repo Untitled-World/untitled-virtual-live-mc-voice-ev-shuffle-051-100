@@ -1,0 +1,23 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6284657311676656802
+  },
+  "m_Name": "CharacterTalkClip",
+  "Offset": 1.950000524520874,
+  "CueName": "voice_mc_ev_shuffle_62_MC_29_20",
+  "Serif": "そりゃほとんど丸一日ぶっ通しで描き続けたら\nそうもなるって～",
+  "Character": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "TextObj": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

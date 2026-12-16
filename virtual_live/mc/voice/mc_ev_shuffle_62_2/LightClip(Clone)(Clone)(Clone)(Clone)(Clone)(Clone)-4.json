@@ -1,0 +1,17 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 209703929059967352
+  },
+  "m_Name": "LightClip(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)",
+  "Offset": 0.0,
+  "targetType": 1,
+  "intensity": 1.0,
+  "characterId": 1187,
+  "Duration": 1.0
+}

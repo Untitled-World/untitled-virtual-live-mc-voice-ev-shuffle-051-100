@@ -1,0 +1,19 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2116989381873044856
+  },
+  "m_Name": "PenlightColorClip(Clone)(Clone)(Clone)(Clone)",
+  "Offset": 0.0,
+  "colorID": 32,
+  "unitType": 6,
+  "start": 0.0,
+  "end": 1.0,
+  "noise": 1.0,
+  "AvatarManager": {}
+}

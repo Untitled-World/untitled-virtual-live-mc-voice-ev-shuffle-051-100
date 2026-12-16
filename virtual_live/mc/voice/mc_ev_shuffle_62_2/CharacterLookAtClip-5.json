@@ -1,0 +1,38 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7154801032555461928
+  },
+  "m_Name": "CharacterLookAtClip",
+  "Offset": 0.0,
+  "targetType": 2,
+  "direction": "",
+  "position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "angle": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "targerCharacterId": 1187,
+  "isContinuousLookAt": 1,
+  "Character": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "PlayerObj": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "BuiledData": {
+    "m_FileID": 0,
+    "m_PathID": -2053545753887523343
+  }
+}

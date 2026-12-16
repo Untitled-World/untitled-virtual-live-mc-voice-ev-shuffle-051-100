@@ -1,0 +1,17 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4969966717482295763
+  },
+  "m_Name": "CheerClip(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)",
+  "aisacKey": "gaya_cheer",
+  "volume": 0.5,
+  "fadeOutTime": 0.0,
+  "fadeInTime": 0.0,
+  "AvatarManager": {}
+}
