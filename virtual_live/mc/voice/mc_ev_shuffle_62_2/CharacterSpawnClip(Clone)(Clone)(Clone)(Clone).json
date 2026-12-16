@@ -1,0 +1,39 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3216611476822313357
+  },
+  "m_Name": "CharacterSpawnClip(Clone)(Clone)(Clone)(Clone)",
+  "Offset": 0.0,
+  "motionKey": "w_normal_wait_04",
+  "facialKey": "normal_01",
+  "effectKey": "",
+  "position": {
+    "x": -0.800000011920929,
+    "y": 0.0,
+    "z": -2.9000000953674316
+  },
+  "targetPosition": "",
+  "direction": "",
+  "directionPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -3.700000047683716
+  },
+  "useCharacterFade": 1,
+  "Character": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Duration": 0.8999999761581421,
+  "BuiledData": {
+    "m_FileID": 0,
+    "m_PathID": -2053545753887523343
+  },
+  "Character3dId": 1185
+}

@@ -1,0 +1,66 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5833018095569713451
+  },
+  "m_Name": "レン",
+  "m_Version": 3,
+  "m_AnimClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Locked": 0,
+  "m_Muted": 0,
+  "m_CustomPlayableFullTypename": "",
+  "m_Curves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Parent": {
+    "m_FileID": 0,
+    "m_PathID": -3194182869829881274
+  },
+  "m_Children": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4642493275670726506
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5105349308173377254
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7697824628346930805
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8015071625869954707
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3099070591858312966
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3475327970024467087
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1253995704813700952
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7813245163612665735
+    }
+  ],
+  "m_Clips": [],
+  "m_Markers": {
+    "m_Objects": []
+  }
+}

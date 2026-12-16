@@ -1,0 +1,66 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5833018095569713451
+  },
+  "m_Name": "瑞希",
+  "m_Version": 3,
+  "m_AnimClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Locked": 0,
+  "m_Muted": 0,
+  "m_CustomPlayableFullTypename": "",
+  "m_Curves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Parent": {
+    "m_FileID": 0,
+    "m_PathID": -3194182869829881274
+  },
+  "m_Children": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1352682885803871019
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3534374729989823149
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -304500921275005399
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5615440456589952041
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5477058652357604253
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3115752851696983517
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 984293090617381719
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 371580511277704916
+    }
+  ],
+  "m_Clips": [],
+  "m_Markers": {
+    "m_Objects": []
+  }
+}

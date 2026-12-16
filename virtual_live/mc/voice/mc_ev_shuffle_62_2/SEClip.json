@@ -1,0 +1,14 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2998621058059575311
+  },
+  "m_Name": "SEClip",
+  "Offset": 0.0,
+  "soundKey": "SE_VL_SCE_017"
+}

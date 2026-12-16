@@ -1,0 +1,66 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5833018095569713451
+  },
+  "m_Name": "奏",
+  "m_Version": 3,
+  "m_AnimClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Locked": 0,
+  "m_Muted": 0,
+  "m_CustomPlayableFullTypename": "",
+  "m_Curves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Parent": {
+    "m_FileID": 0,
+    "m_PathID": -3194182869829881274
+  },
+  "m_Children": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -9200423709072738701
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3070685417473132568
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2550886762501175110
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2721722867751494657
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2182281955672031443
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3883309948086683074
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 581528686042068197
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4014735009142241764
+    }
+  ],
+  "m_Clips": [],
+  "m_Markers": {
+    "m_Objects": []
+  }
+}

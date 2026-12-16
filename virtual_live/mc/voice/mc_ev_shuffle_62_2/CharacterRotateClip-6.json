@@ -1,0 +1,110 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3130265979916583225
+  },
+  "m_Name": "CharacterRotateClip",
+  "Offset": 0.0,
+  "speed": 0,
+  "direction": "",
+  "directionPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -4.0
+  },
+  "Character": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "BuiledData": {
+    "m_FileID": 0,
+    "m_PathID": -2053545753887523343
+  },
+  "Clip": {
+    "m_Version": 1,
+    "m_Start": 33.4348035176595,
+    "m_ClipIn": 0.0,
+    "m_Asset": {
+      "m_FileID": 0,
+      "m_PathID": 4446709360146310432
+    },
+    "m_Duration": 0.5,
+    "m_TimeScale": 1.0,
+    "m_ParentTrack": {
+      "m_FileID": 0,
+      "m_PathID": 3475327970024467087
+    },
+    "m_EaseInDuration": 0.0,
+    "m_EaseOutDuration": 0.0,
+    "m_BlendInDuration": 0.0,
+    "m_BlendOutDuration": 0.0,
+    "m_MixInCurve": {
+      "m_Curve": [
+        {
+          "time": 0.0,
+          "value": 0.0,
+          "inSlope": 0.0,
+          "outSlope": 0.0,
+          "weightedMode": 0,
+          "inWeight": 0.0,
+          "outWeight": 0.0
+        },
+        {
+          "time": 1.0,
+          "value": 1.0,
+          "inSlope": 0.0,
+          "outSlope": 0.0,
+          "weightedMode": 0,
+          "inWeight": 0.0,
+          "outWeight": 0.0
+        }
+      ],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 4
+    },
+    "m_MixOutCurve": {
+      "m_Curve": [
+        {
+          "time": 0.0,
+          "value": 1.0,
+          "inSlope": 0.0,
+          "outSlope": 0.0,
+          "weightedMode": 0,
+          "inWeight": 0.0,
+          "outWeight": 0.0
+        },
+        {
+          "time": 1.0,
+          "value": 0.0,
+          "inSlope": 0.0,
+          "outSlope": 0.0,
+          "weightedMode": 0,
+          "inWeight": 0.0,
+          "outWeight": 0.0
+        }
+      ],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 4
+    },
+    "m_BlendInCurveMode": 0,
+    "m_BlendOutCurveMode": 0,
+    "m_ExposedParameterNames": [],
+    "m_AnimationCurves": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Recordable": 0,
+    "m_PostExtrapolationMode": 0,
+    "m_PreExtrapolationMode": 0,
+    "m_PostExtrapolationTime": 0.0,
+    "m_PreExtrapolationTime": 0.0,
+    "m_DisplayName": "CharacterRotateClip"
+  }
+}
